@@ -14,7 +14,7 @@ O Centro de Comando Espacial funciona como uma API para o registro de viagens es
 * `bundle exec rails db:create db:migrate db:seed`
 * Para rodar os testes: `bundle exec rspec`
 
-**Observação:** Você pode acessar a API de produção através da URL `https://new-space-center-5a79882744b3.herokuapp.com`, utilizando o Bearer Token `ec68339123cd4cc913ea19ec970c96d4`
+**Observação:** Você pode acessar a API de produção através da URL `https://new-space-center-5a79882744b3.herokuapp.com`, utilizando o Bearer Token `ec68339123cd4cc913ea19ec970c96d4`. Para mais informações da API, acesse a [documentação](https://github.com/carolinakarklis/new_space_center/wiki/Documenta%C3%A7%C3%A3o-da-API)
 
 ### Atenção especial
 
